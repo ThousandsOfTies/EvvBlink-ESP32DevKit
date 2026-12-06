@@ -10,6 +10,8 @@ every 500 ms. Pressing the button switches between 500 ms and 125 ms.
 | Product | `main`, with component paths in `product.json` and wiring in `hardware/connections.csv` |
 
 The application is pinned to the same commit as the RP2350-PLUS Product.
+The firmware entry point in `platform/blink_product.cpp` connects the
+application to the board's generic I/O functions using the Product's wiring.
 
 ## Build and try it
 
