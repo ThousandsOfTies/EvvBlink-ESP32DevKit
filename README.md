@@ -10,8 +10,9 @@ every 500 ms. Pressing the button switches between 500 ms and 125 ms.
 | Product | `main`, with component paths in `product.json` and wiring in `hardware/connections.csv` |
 
 The application is pinned to the same commit as the RP2350-PLUS Product.
-The shared App entry point in `sources/app/platform/blink_product.cpp`
-connects the application to the board I/O using the Product's wiring.
+The App headers define Blink behavior and interval log messages. This Product's
+`src/main.cpp` implements Arduino's `setup()` and `loop()`, uses the pins generated
+in `.evv/pins.h`, and passes the active-low button's pressed state to the App.
 
 ## Build and try it
 
