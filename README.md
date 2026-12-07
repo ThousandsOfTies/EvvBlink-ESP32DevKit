@@ -5,7 +5,7 @@ every 500 ms. Pressing the button switches between 500 ms and 125 ms.
 
 | Component | Source |
 | --- | --- |
-| Application | This repository's `app` branch, pinned in `sources/app/` |
+| Application | [evv-app-blink](https://github.com/ThousandsOfTies/evv-app-blink), pinned in `sources/app/` |
 | Board | `evv-board-esp32-devkit`, pinned in `sources/board/` |
 | Product | `main`, with component paths in `product.json` and wiring in `hardware/connections.csv` |
 

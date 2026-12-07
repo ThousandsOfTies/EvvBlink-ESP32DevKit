@@ -1,7 +1,7 @@
 [submodule "sources/app"]
 	path = sources/app
-	url = ../EvvBlink-ESP32DevKit.git
-	branch = app
+	url = ../evv-app-blink.git
+	branch = main
 [submodule "sources/board"]
 	path = sources/board
 	url = ../evv-board-esp32-devkit.git
