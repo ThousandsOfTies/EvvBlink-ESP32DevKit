@@ -5,8 +5,8 @@ every 500 ms. Pressing the button switches between 500 ms and 125 ms.
 
 | Component | Source |
 | --- | --- |
-| Application | [evv-app-blink](https://github.com/ThousandsOfTies/evv-app-blink), pinned in `sources/app/` |
-| Board | `evv-board-esp32-devkit`, pinned in `sources/board/` |
+| Application | [evv-app-blink](https://github.com/ThousandsOfTies/evv-app-blink), pinned in `repos/app/` |
+| Board | `evv-board-esp32-devkit`, pinned in `repos/board/` |
 | Product | `main`, with component paths in `product.json` and wiring in `hardware/connections.csv` |
 
 The application is pinned to the same commit as the RP2350-PLUS Product.
